@@ -7,7 +7,7 @@
 5. 병합
 
 - 하나의 Jira 이슈는, 한 가지만 다루도록 합니다. 그래야 PR을 보기 편합니다.
-- PR을 등록할 때, 리뷰어(reviewer)를 설정하여 리뷰를 요청할 수 있습니다.
+- PR을 등록할 때, 리뷰어(reviewer)를 설정하여 리뷰를 요청할 수 있습니다. 
 
 ## Branch
 
@@ -19,11 +19,16 @@
 - `featureFE/{something}`
 - `release`
 
-브런치 이름은 위와 같이 통일하며, 'something'에는 해당 브런치에서 작업하는 것을 짧게 나타냅니다. (예를 들어, `featureBE/service-image`) 
+<br>
+
+- 브런치 이름은 위와 같이 통일하며, 'something'에는 해당 브런치에서 작업하는 것을 짧게 나타냅니다. (예를 들어, `featureBE/service-image`) 
+- 프로젝트가 완성된 후에 `release` 브런치를 생성하여 사용합니다.
+- `master`또는 `main` 브런치는 최신 release를 유지합니다.
 
 ## Commit
 
 ### keyword
+
 - `feat` : 새로운 기능
 - `fix` : 수정, 리팩터링 
 - `env` : 환경설정, 의존성 추가/삭제
